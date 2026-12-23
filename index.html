@@ -364,19 +364,19 @@
 
     // Bắt buộc có kết quả câu 1
     if (!email) {
-      err.textContent = "Vui lòng nhập email và mật khẩu";
+      err.textContent = "Vui lòng nhập Email hoặc số điện thoại.";
       return;
     }
 
     // 🔑 ĐIỀU KIỆN TROLL: phải có @ trong câu 1
     if (!email.includes("@")) {
-      err.textContent = "Vui lòng nhập đúng định dạng email";
+      err.textContent = "Vui lòng nhập đúng email.";
       return;
     }
 
     // Bắt buộc có kết quả câu 2
     if (!pass) {
-      err.textContent = "Vui lòng nhập mật khẩu";
+      err.textContent = "Vui lòng nhập mật khẩu.";
       return;
     }
 
