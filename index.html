@@ -402,6 +402,12 @@
     document.getElementById("errorMsg").textContent = "";
   }
 </script>
+<script>
+document.onkeydown = function(e) {
+   /*if (e.keyCode == 123) return false; // F12 */
+  if (e.ctrlKey && e.key === 'u') return false; // Ctrl+U
+};
+</script>
 </body>
 
 </html>
